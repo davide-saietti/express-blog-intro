@@ -1,0 +1,52 @@
+[
+   {
+      "id":1,
+      "titolo":"Benvenuto nel mio blog",
+      "contenuto":"Questo è il mio primo articolo!",
+      "immagine":"/media/ciambellone.jpeg",
+      "tags":[
+         "intro",
+         "blog"
+      ]
+   },
+   {
+      "id":2,
+      "titolo":"Il mio viaggio in montagna",
+      "contenuto":"Esperienza indimenticabile tra natura e relax.",
+      "immagine":"/media/cracker_barbabietola.jpeg",
+      "tags":[
+         "travel",
+         "mountain"
+      ]
+   },
+   {
+      "id":3,
+      "titolo":"La mia ricetta preferita",
+      "contenuto":"Ecco come preparo la mia pasta speciale!",
+      "immagine":"/media/pane_fritto_dolce.jpeg",
+      "tags":[
+         "food",
+         "recipe"
+      ]
+   },
+   {
+      "id":4,
+      "titolo":"Come mi organizzo mentre studio",
+      "contenuto":"Un metodo semplice che mi aiuta ogni giorno.",
+      "immagine":"/media/pasta_barbabietola.jpeg",
+      "tags":[
+         "life",
+         "study"
+      ]
+   },
+   {
+      "id":5,
+      "titolo":"Il mio setup da programmatore",
+      "contenuto":"Minimal, funzionale e super comfy.",
+      "immagine":"/media/torta_paesana.jpeg",
+      "tags":[
+         "tech",
+         "setup"
+      ]
+   }
+]
